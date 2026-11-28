@@ -317,6 +317,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Dungeon_Tiles_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 295
+        width: 20
+        height: 24
+      alignment: 9
+      pivot: {x: 0.8303843, y: 1.4363476}
+      border: {x: 0, y: 0, z: 2, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a60de97936a9e848876179c3402bdd8
+      internalID: -1851983694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -339,6 +361,7 @@ TextureImporter:
       Dungeon_Tiles_5: -2113989716
       Dungeon_Tiles_6: 1286090026
       Dungeon_Tiles_7: 1643315950
+      Dungeon_Tiles_8: -1851983694
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
