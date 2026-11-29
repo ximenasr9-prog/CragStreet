@@ -25,7 +25,7 @@ public class Door : Interactuable
           collider = GetComponent<Collider2D>();
 
           //Segun el tamaño del array, sera nuetro targer
-          switchesOnTarget = switches.Length;
+          switchesOnTarget = switches.Length*2;
           
           //Ciclamos todos los Switches
           foreach (Switch sw in switches)
