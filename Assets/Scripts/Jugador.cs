@@ -18,11 +18,6 @@ public class Jugador : Vivo
     {
         Update_Input();
     }
-
-    private void FixedUpdate()
-    {
-        FixedUpdate_Movimiento();
-    }
     
     private void Update_Input()
     {
@@ -53,17 +48,27 @@ public class Jugador : Vivo
     #endregion INVENTARIO
     
     #region MOVIMIENTO
-    public float velocidad = 5;
-    public Vector2 axis;
+    
 
     private void FixedUpdate_Movimiento()
     {
-        rb.linearVelocity = axis * velocidad;
+        
     }
     #endregion MOVIMIENTO
     
-    #region INTERACTUABLES
+    #region TRIGGERS
     private Interactuable interactuable;
+
+    private void OnCollisionEnter2D(Collision2D other)
+    {
+        switch (other.gameObject.layer)
+        {
+            //Enemigos
+            case 10:
+                Morir();
+                break;
+        }
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -74,7 +79,10 @@ public class Jugador : Vivo
                 //Va a guardar la referencia del interactuable
                 interactuable = other.GetComponent<Interactuable>();
                 break;
-                
+            
+            default:
+                if(other.CompareTag("Victoria")) Victoria();
+                break;
         }
     }
 
@@ -90,9 +98,26 @@ public class Jugador : Vivo
                 
         }
     }
-    #endregion INTERACTUABLES
+    #endregion TRIGGERS
 
     #region ESTADOS
-    public bool SuperFuerza;
+    internal bool SuperFuerza;
+
+    public void Morir()
+    {
+        animator.SetBool("Muerto", true);
+        GameManager.MostrarPantallaMuerte();
+    }
+    
+    public void Revivir()
+    {
+        animator.SetBool("Muerto", false);
+        rb.position = Vector2.zero;
+    }
+
+    public void Victoria()
+    {
+        GameManager.MostrarPantallaVictoria();
+    }
     #endregion ESTADOS
 }
