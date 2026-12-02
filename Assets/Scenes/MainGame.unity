@@ -148,7 +148,7 @@ Transform:
   m_GameObject: {fileID: 10791269}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 28.9, y: 30.6, z: 0}
+  m_LocalPosition: {x: 28.68, y: 30.42, z: 0}
   m_LocalScale: {x: 6.4132752, y: 4.9784203, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -301,7 +301,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 8
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7674905013434359771, guid: 4b9e18c102f7bc04d82168db5d8ed00f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -829,6 +829,7 @@ GameObject:
   m_Component:
   - component: {fileID: 138662711}
   - component: {fileID: 138662710}
+  - component: {fileID: 138662712}
   m_Layer: 0
   m_Name: GameManger
   m_TagString: Untagged
@@ -866,8 +867,21 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1157551376}
+  - {fileID: 1787985460}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &138662712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 138662709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71542284395ea574c8c7f1761744e109, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuManager
 --- !u!1 &172772005
 GameObject:
   m_ObjectHideFlags: 0
@@ -3310,7 +3324,7 @@ Transform:
   m_GameObject: {fileID: 504318020}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -49.183914, y: 34.159996, z: 0}
+  m_LocalPosition: {x: -48.73, y: 34.159996, z: 0}
   m_LocalScale: {x: 8.221304, y: 8.138835, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4177,7 +4191,7 @@ Transform:
   m_GameObject: {fileID: 754409055}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -32.0028, y: -2.2399998, z: 0}
+  m_LocalPosition: {x: -32.13, y: -2.17, z: 0}
   m_LocalScale: {x: 8.221304, y: 8.138835, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4921,7 +4935,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1286090026, guid: 4b9e18c102f7bc04d82168db5d8ed00f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -6507,7 +6521,6 @@ RectTransform:
   m_Children:
   - {fileID: 1949368093}
   - {fileID: 229274472}
-  - {fileID: 1787985460}
   m_Father: {fileID: 1157551376}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -8929,7 +8942,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1787985458}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 11500000, guid: 71542284395ea574c8c7f1761744e109, type: 3}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1787985458
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8975,17 +9000,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1787985456}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5493056, y: 0.5493056, z: 0.5493056}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 559419784}
-  m_Father: {fileID: 1188301369}
+  m_Father: {fileID: 138662711}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -652.7395, y: -311.31592}
+  m_AnchoredPosition: {x: 168.7799, y: 116.82578}
   m_SizeDelta: {x: 267.4791, y: 143.3683}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1803681773
